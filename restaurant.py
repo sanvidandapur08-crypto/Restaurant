@@ -26,9 +26,13 @@ else:
     print("Invalid selection!")
     exit()
 total = price * quantity
+discount=total*5
+finalbill=total-discount
 print("\n===== CUSTOMER BILL =====")
 print("Customer Name:", name)
 print("Food Item:", item)
 print("Quantity:", quantity)
 print("Price:", price)
 print("Total Bill: Rs.", total)
+print("Final Bill: Rs.", finalbill)
+
